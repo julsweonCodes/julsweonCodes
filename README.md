@@ -6,18 +6,17 @@ Hi, I'm Julsweon!<br>
 </p>
 
 <!-- GitHub Stats Section -->
+<!--
 <h3 align="center">📊 GitHub Stats</h3>
-<div align="center">
+<p align="center">
 	<img src="https://github-readme-stats.vercel.app/api?username=julsweonCodes&show_icons=true&theme=default" alt="GitHub Stats" />
 	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=julsweonCodes&layout=compact&theme=default" alt="Top Languages" />
-</div>
-<div align="center">
-	<img src="https://github-readme-streak-stats.herokuapp.com/?user=julsweonCodes&theme=default" alt="GitHub Streak" />
-</div>
-<!-- Title Section -->
-<div align="center">
-	<img src="https://github.com/rzashakeri/beautify-github-profile/assets/101691440/92118a53-c5b6-40bc-bf8c398d7b51" />
-</div>
+</p>
+<p align="center">
+	<img src="https://github-readme-streak-stats.demolab.com?user=julsweonCodes&theme=default" alt="GitHub Streak" />
+</p>
+-->
+
 
 <!-- Tech Stack Section -->
 <h3 align="center">✨ Tech Stack ✨</h3>
