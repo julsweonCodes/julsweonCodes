@@ -8,11 +8,11 @@ Hi, I'm Julsweon!<br>
 <!-- GitHub Stats Section -->
 <h3 align="center">📊 GitHub Stats</h3>
 <div align="center">
-	<img src="https://github-readme-stats.vercel.app/api?username=julsweon&show_icons=true&theme=default" alt="GitHub Stats" />
-	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=julsweon&layout=compact&theme=default" alt="Top Languages" />
+	<img src="https://github-readme-stats.vercel.app/api?username=julsweonCodes&show_icons=true&theme=default" alt="GitHub Stats" />
+	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=julsweonCodes&layout=compact&theme=default" alt="Top Languages" />
 </div>
 <div align="center">
-	<img src="https://github-readme-streak-stats.herokuapp.com/?user=julsweon&theme=default" alt="GitHub Streak" />
+	<img src="https://github-readme-streak-stats.herokuapp.com/?user=julsweonCodes&theme=default" alt="GitHub Streak" />
 </div>
 <!-- Title Section -->
 <div align="center">
